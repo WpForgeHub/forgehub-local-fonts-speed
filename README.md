@@ -1,6 +1,6 @@
-![ForgeHub Local Google Fonts & Bloat Remover](assets/banner-1544x500.png)
+![ForgeHub Local Fonts & Speed](assets/banner-1544x500.png)
 
-# ForgeHub Local Google Fonts & Bloat Remover
+# ForgeHub Local Fonts & Speed
 
 ![Version](https://img.shields.io/badge/Version-1.0.0-0ea5e9?style=flat-square)
 ![License](https://img.shields.io/badge/License-GPLv2%20or%20later-10b981?style=flat-square)
@@ -26,6 +26,14 @@ Remove frontend bloat with one-click toggles and host Google Fonts locally as WO
 | Local `@font-face` CSS Rewriting & Google Preconnect Stripping (GDPR) | — | ✅ |
 | Configurable `font-display` Control (`swap`, `optional`, `fallback`, `auto`, `block`) | — | ✅ |
 | Local Font Cache Inspector, Manual Pre-Cache & One-Click Cache Clear | — | ✅ |
+
+---
+
+## 📸 Admin Preview
+
+<p align="center">
+  <img src="assets/screenshot-1.png" alt="ForgeHub Local Fonts & Speed WordPress Admin Settings" width="100%" />
+</p>
 
 ## Installation
 
